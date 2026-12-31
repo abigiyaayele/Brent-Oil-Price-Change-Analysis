@@ -1,0 +1,29 @@
+date,event,category,expected,source
+1990-08-02,Iraq invades Kuwait,conflict,up,https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm
+1991-01-17,Desert Storm air war begins,conflict,up,https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm
+1998-03-22,"Saudi Arabia, Venezuela and Mexico announce cuts",opec,up,https://www.csmonitor.com/1998/0324/032498.us.us.3.html
+1999-03-23,OPEC and allies agree to cut 2.1 million barrels a day,opec,up,https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm
+2001-09-11,September 11 attacks,demand,down,https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm
+2003-03-19,US-led invasion of Iraq begins,conflict,up,https://www.laohamutuk.org/OilWeb/Finances/PetFund/PFPassage/PFPaper/EIA%20Chronology.htm
+2008-09-15,Lehman Brothers files for bankruptcy,demand,down,https://www.history.com/this-day-in-history/september-15/lehman-brothers-collapses
+2008-12-17,OPEC agrees its largest cut to date,opec,up,https://www.opec.org/pr-detail/463-17-dec-2008.html
+2012-01-23,EU agrees an embargo on Iranian oil,sanctions,up,https://www.npr.org/sections/thetwo-way/2012/01/23/145631214/eu-approves-embargo-on-iranian-oil
+2014-11-27,OPEC keeps its output target despite falling prices,opec,down,https://cfr.org/timeline/oil-dependence-and-us-foreign-policy
+2015-07-14,Iran nuclear deal announced,sanctions,down,https://www.pbs.org/newshour/world/key-moments-in-the-unraveling-of-the-iran-nuclear-deal
+2016-11-30,OPEC agrees its first cut since 2008,opec,up,https://www.npr.org/sections/thetwo-way/2016/11/30/503863756/opec-agrees-to-first-cut-in-oil-production-since-2008
+2018-05-08,US leaves the Iran nuclear deal,sanctions,up,https://www.pbs.org/newshour/world/key-moments-in-the-unraveling-of-the-iran-nuclear-deal
+2019-09-14,Attack on the Abqaiq plant in Saudi Arabia,conflict,up,https://www.eia.gov/todayinenergy/detail.php?id=41413
+2020-03-06,OPEC and Russia fail to agree cuts,opec,down,https://www.axios.com/2020/03/06/oil-plunges-opec-russia-talks-collapse
+2020-04-12,OPEC+ agrees record cuts,opec,up,https://en.wikipedia.org/wiki/2020%E2%80%932022_world_oil_market_chronology
+2021-11-26,Omicron variant raises demand fears,demand,down,https://www.eia.gov/todayinenergy/detail.php?id=50618
+2022-02-24,Russia invades Ukraine,conflict,up,https://en.wikipedia.org/wiki/2020%E2%80%932022_world_oil_market_chronology
+2022-10-05,OPEC+ cuts its target by 2 million barrels a day,opec,up,https://amp.cnn.com/cnn/2013/07/30/world/opec-fast-facts
+2022-12-05,EU embargo and G7 price cap on Russian crude take effect,sanctions,up,https://fortune.com/2022/12/05/e-u-and-g7-boycott-on-russian-crude-sparks-rise-in-oil-prices/
+2023-04-02,OPEC+ members announce surprise cuts,opec,up,https://www.aljazeera.com/news/2023/4/2/opec-oil-alliance-announces-surprise-production-cuts-from-may
+2023-10-07,Hamas attacks Israel,conflict,up,https://www.axios.com/2023/10/10/oil-prices-israel-hamas-war
+2025-04-02,US announces sweeping tariffs,demand,down,https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/040325-oil-futures-crude-prices-sink-after-trump-unveils-sweeping-new-tariffs
+2025-06-13,Israel strikes Iran,conflict,up,https://www.eia.gov/todayinenergy/detail.php?id=65884
+2026-02-28,US and Israel strike Iran and Hormuz closes,conflict,up,https://straitinsider.com/strait-of-hormuz/timeline/
+2026-04-08,US-Iran ceasefire,easing,down,https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis
+2026-06-14,US and Iran announce a deal to reopen Hormuz,easing,down,https://www.spokesman.com/stories/2026/jun/14/oil-falls-4-to-three-month-low-after-trump-says-de/
+2026-07-13,US reinstates its blockade of Iranian ports,conflict,up,https://worldoil.com/news/2026/7/13/oil-surges-as-trump-reinstates-hormuz-blockade-proposes-transit-fee/
