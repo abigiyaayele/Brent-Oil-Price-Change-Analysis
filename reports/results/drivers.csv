@@ -1,0 +1,7 @@
+driver,effect,low,high,p_value,sample
+dollar,-3.85379,-5.28701,-2.42058,1.36296e-07,all months
+us_industry,4.05853,2.34036,5.77669,3.66221e-06,all months
+global_activity,0.827159,-0.645762,2.30008,0.27104,all months
+dollar,-3.23668,-4.49999,-1.97337,5.12554e-07,without 2020
+us_industry,0.748837,-0.451338,1.94901,0.221367,without 2020
+global_activity,1.39007,0.147497,2.63264,0.0283349,without 2020
