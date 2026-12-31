@@ -1,0 +1,7 @@
+driver,driver_predicts_brent_p,brent_predicts_driver_p,sample
+dollar,0.00526411,0.997537,all months
+us_industry,6.70561e-05,7.774e-10,all months
+global_activity,0.0428941,0.0131837,all months
+dollar,0.00155772,0.939627,before 2020
+us_industry,0.464714,0.0480967,before 2020
+global_activity,0.132627,0.425153,before 2020

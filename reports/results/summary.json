@@ -1,0 +1,68 @@
+{
+  "data": {
+    "original_rows": 9011,
+    "original_end": "2022-11-14",
+    "fred_end": "2026-12-29",
+    "shared_days": 8119,
+    "different_days": 15,
+    "different_from": "2020-02-20",
+    "different_to": "2020-03-31",
+    "largest_difference": 4.34,
+    "days_only_in_original": 892,
+    "days": 10052,
+    "start": "1987-05-20",
+    "end": "2026-12-29"
+  },
+  "volatility": {
+    "breaks": 10,
+    "confirmed": 9,
+    "penalty": 29.54503159104993,
+    "clustering_median": 6.5,
+    "clustering_share_as_many": 0.11,
+    "breaks_fred_only": [
+      "1990-07-13",
+      "1991-03-08",
+      "1996-01-05",
+      "2008-07-11",
+      "2009-01-09",
+      "2012-07-27",
+      "2014-11-14",
+      "2020-01-10",
+      "2020-07-10",
+      "2026-03-06"
+    ]
+  },
+  "levels": {
+    "breaks": 9,
+    "explained": 0.932937464181366,
+    "random_walk_median": 0.9464011882818997,
+    "p_value": 0.6227544910179641
+  },
+  "events": {
+    "count": 28,
+    "individually_clear": 7,
+    "false_positives": {
+      "1985": 0.06569343065693431,
+      "1990": 0.06208053691275168,
+      "1995": 0.06127659574468085,
+      "2000": 0.048252911813643926,
+      "2005": 0.036286919831223625,
+      "2010": 0.0494458653026428,
+      "2015": 0.0539568345323741,
+      "2020": 0.03668763102725367,
+      "2025": 0.02040816326530612
+    }
+  },
+  "drivers": {
+    "months": 249,
+    "start": "2006-02",
+    "end": "2026-10",
+    "r_squared": 0.3228766990819715,
+    "r_squared_without_2020": 0.1725932088274963,
+    "prediction_lags": 1
+  },
+  "risk": {
+    "chosen": "gjr_garch",
+    "saved": "gjr_garch"
+  }
+}
