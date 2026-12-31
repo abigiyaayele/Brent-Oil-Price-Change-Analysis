@@ -10,7 +10,7 @@ It also checks each answer against what chance alone would produce.
 
 | Question | Answer | Evidence |
 | --- | --- | --- |
-| When did the market change? | There were four bursts of extreme volatility: 1990–91, 2008, 2020 and 2026. | Volatility rose to 75–104% a year, from 24–37% in the longest calmer periods. |
+| When did the market change? | There were four bursts of extreme volatility: 1990–91, 2008, 2020 and 2026. | Volatility rose to 75–104% a year, from 16–37% in the calmer periods. |
 | Did prices move between fixed levels? | This cannot be shown. | Random prices with no breaks fit "levels" just as well (p = 0.62). |
 | Do big events move Brent? | Some do. 7 of 28 stand out from ordinary days. | Tested against every ordinary day, corrected for 28 tests. |
 | Can the price be forecast? | No model beat "same as today". | Four models, about 5,000 forecasts each for 1, 5 and 20 days ahead. |
