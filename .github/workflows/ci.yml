@@ -39,3 +39,14 @@ jobs:
       - run: make setup
       - run: make pipeline
       - run: .venv/bin/brent range --days 20
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t brent .
+      - run: docker run -d --name brent -p 8501:8501 brent
+      - name: Wait for the dashboard to answer
+        run: curl --fail --retry 20 --retry-delay 2 --retry-all-errors http://localhost:8501/_stcore/health
+      - run: docker exec brent brent range --days 20
